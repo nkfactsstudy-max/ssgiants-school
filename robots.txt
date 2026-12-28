@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nkfactsstudy-max.github.io/ssgiants-school/sitemap.xml
